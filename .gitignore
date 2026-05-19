@@ -1,0 +1,12 @@
+__pycache__/
+.venv/
+venv/
+env/
+.DS_Store
+*.pyc
+
+# Local input assets and generated output
+/input/*
+!/input/.gitignore
+/output/*
+!/output/.gitignore
